@@ -1,79 +1,192 @@
 # 👋 Hola, soy Karen Caro
 
-🎯 **Data Analyst Junior** enfocada en métricas de negocio, análisis de cohortes y optimización de funnels de conversión.
+### 📊 Data Analyst Junior | SQL | Python | Tableau | Business Intelligence
 
+Apasionada por transformar datos en decisiones estratégicas mediante el análisis de datos, visualización de información y desarrollo de soluciones que apoyan la toma de decisiones.
 
-🌎 Abierta a oportunidades remotas  
+Actualmente desarrollo proyectos de Business Analytics enfocados en:
 
----
+- 📈 KPIs de negocio
+- 👥 Análisis de Cohortes
+- 🔄 Funnel Analysis
+- 🧪 A/B Testing
+- 📊 Dashboards interactivos en Tableau
+- 🐍 Python para análisis de datos
 
-## 🎓 Educación
-
-📚 Bootcamp en Análisis de Datos – TripleTen (2025)  
-Formación intensiva en SQL, análisis de KPIs y toma de decisiones basada en datos.
-
----
-
-## 📊 Proyectos Destacados
-## 📊 Análisis de Clientes - ConnectaTel
-
-- Limpieza y análisis de datos de clientes de telecomunicaciones.
-- Segmentación por nivel de uso y grupo de edad.
-- Identificación de patrones de comportamiento y oportunidades de negocio.
-- Visualización de datos y generación de insights accionables.
-
-🔗 [Ver proyecto](https://github.com/karencaro-data/elecom-analysis-sprint7-final-project-)
-### 📈 Análisis de Retención por Cohortes
-- Construcción de cohortes mensuales en SQL.
-- Cálculo de retención M1, M2 y M3.
-- Identificación de patrones de churn.
-- Segmentación por geografía para detectar mayor abandono.
-🔗 [Ver proyecto](https://github.com/karencaro-data/analisis-retencion-cohortes-ecommerce )
-
-
-
-### 🌎 Movilidad Urbana vs Productividad LATAM
-- Integración y limpieza de datasets.
-- Análisis de correlación entre congestión vehicular y PIB per cápita.
-- Identificación de ciudades prioritarias para inversión en infraestructura.
-🔗 [Ver proyecto](https://github.com/karencaro-data/analisis-movilidad-productividad-latam)
+🌎 Abierta a oportunidades remotas en Latinoamérica y Brasil.
 
 ---
 
-## 🛠 Herramientas & Tecnologías
+# 🎓 Educación
 
-💾 SQL  
-📊 Excel  
-🐙 GitHub  
-📓 Google Colab  
+**Bootcamp en Análisis de Datos – TripleTen (2026)**
 
----
+Formación intensiva en:
 
-## 📈 Habilidades
-
-✔️ Cohort Analysis  
-✔️ Funnel Analysis  
-✔️ Retención & Churn  
-✔️ KPIs de negocio  
-✔️ Data Cleaning  
-✔️ Análisis Exploratorio (EDA)  
+- SQL
+- Python
+- Business Analytics
+- Tableau
+- Estadística
+- Storytelling con datos
+- Dashboards ejecutivos
 
 ---
 
-## 🌎 Idiomas
+# 🚀 Portfolio de Data Analytics
 
-🇪🇸 Español — Nativo  
-🇵🇹 Portugués — Intermedio  
+## 🥇 RappiPlus Business Analytics ⭐ Proyecto Final
 
+Proyecto integral de Business Analytics para una empresa de e-commerce.
+
+### Incluye:
+
+- KPIs de negocio
+- Revenue & Profit Analysis
+- Marketing Performance
+- Funnel Analysis
+- Cohort Analysis
+- A/B Testing
+- Dashboard Ejecutivo en Tableau
+- Dashboard de Análisis Detallado
+
+🔗 Repositorio
+
+https://github.com/karencaro-data/rappiplus-business-analytics
 
 ---
 
-## 🚀 Actualmente fortaleciendo
+## 🥈 Customer Analytics - ConnectaTel
 
-- Optimización de métricas de negocio  
-- Storytelling con datos  
-- Mejores prácticas en análisis estratégico  
+Proyecto de análisis de clientes para identificar patrones de uso, segmentación y oportunidades de retención.
 
+### Incluye:
+
+- Limpieza de datos
+- Segmentación de clientes
+- KPIs
+- Análisis exploratorio (EDA)
+- Insights de negocio
+
+🔗 Repositorio
+
+https://github.com/karencaro-data/elecom-analysis-sprint7-final-project-
+
+---
+
+## 🥉 Cohort Retention Analysis
+
+Proyecto de análisis de retención para una empresa de e-commerce utilizando SQL.
+
+### Incluye:
+
+- Construcción de Cohortes
+- Retención M1, M2 y M3
+- Análisis de Churn
+- Segmentación por país
+
+🔗 Repositorio
+
+https://github.com/karencaro-data/analisis-retencion-cohortes-ecommerce
+
+---
+
+## 🏅 Urban Mobility vs Productivity LATAM
+
+Proyecto de análisis de datos abiertos para evaluar la relación entre movilidad urbana y productividad económica.
+
+### Incluye:
+
+- Integración de datasets
+- Limpieza de datos
+- Correlaciones
+- Visualizaciones
+- Insights para infraestructura
+
+🔗 Repositorio
+
+https://github.com/karencaro-data/analisis-movilidad-productividad-latam
+
+---
+
+# 🛠 Tecnologías
+
+## Lenguajes
+
+- SQL
+- Python
+
+## Librerías
+
+- Pandas
+- NumPy
+- Matplotlib
+
+## Visualización
+
+- Tableau
+- Power BI
+- Excel
+
+## Herramientas
+
+- Git
+- GitHub
+- Jupyter Notebook
+- Google Colab
+
+---
+
+# 💼 Áreas de Especialización
+
+- Business Analytics
+- KPI Analysis
+- Customer Analytics
+- Funnel Analysis
+- Cohort Analysis
+- Retention Analysis
+- A/B Testing
+- Exploratory Data Analysis (EDA)
+- Data Cleaning
+- Dashboard Development
+- Business Intelligence
+
+---
+
+# 📚 Actualmente aprendiendo
+
+- Storytelling con datos
+- Visualización avanzada en Tableau
+- Optimización de métricas de negocio
+- Machine Learning básico
+- Buenas prácticas en Git y GitHub
+
+---
+
+# 🌎 Idiomas
+
+- 🇪🇸 Español — Nativo
+- 🇧🇷 Portugués — Intermedio
+
+---
+
+# 📫 Contacto
+
+📧 **Correo**
+
+milthonteamo12@gmail.com
+
+💼 **LinkedIn**
+
+https://www.linkedin.com/in/karen-caro-0942253b3/
+
+🐙 **GitHub**
+
+https://github.com/karencaro-data
+
+---
+
+> ⭐ **Transformando datos en decisiones de negocio mediante análisis, visualización y Business Intelligence.**
 ---
 
 ✨ *Turning data into business decisions.*
